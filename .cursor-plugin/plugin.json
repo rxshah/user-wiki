@@ -1,0 +1,20 @@
+{
+  "name": "user-wiki",
+  "displayName": "User wiki",
+  "version": "1.0.0",
+  "description": "Builds and lints an owner wiki made of dated one-fact lines.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/user-wiki",
+  "repository": "https://github.com/rxshah/user-wiki",
+  "license": "MIT",
+  "keywords": [
+    "user-wiki",
+    "grok-bot",
+    "wiki",
+    "memory"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
