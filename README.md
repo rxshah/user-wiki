@@ -1,5 +1,7 @@
 # User wiki
 
+<img src="assets/icon.png" width="128">
+
 User wiki is the skill a Grok Bot loads when it builds or maintains a wiki about the owner. The wiki is a small folder of markdown pages. Facts are dated one-line entries, each with a source. This bot is the only writer. Other bots read the pages instead of restating rules in their prompts.
 
 ## Install
